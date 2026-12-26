@@ -13,7 +13,7 @@
 
 ### 👋 Hi, I'm Emirkan
 
-Software developer based in Istanbul. Mobile is home base — I've been shipping **Flutter** apps for 4+ years, a lot of them in fintech, and I also write native **iOS** apps in **Swift / SwiftUI** — but I build across the stack: **Go** services, **Rust** tools, web dashboards and, lately, tooling for **AI coding agents**.
+Software developer based in Istanbul. Mobile is home base — I've been shipping **Flutter** apps for 5+ years, a lot of them in fintech, and I also write native **iOS** apps in **Swift / SwiftUI** — but I build across the stack: **Go** services, **Rust** tools, web dashboards and, lately, tooling for **AI coding agents**.
 
 - 📱 Flutter apps for iOS & Android, with native code in Swift and Kotlin when Flutter isn't enough
 - 🍎 Native iOS apps in Swift and SwiftUI
